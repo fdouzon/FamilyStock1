@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.FamilyStock" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">#C8E6C9</item>
+        <item name="colorOnPrimaryContainer">#1B5E20</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">#FFE0B2</item>
+        <item name="colorOnSecondaryContainer">#E65100</item>
+
+        <!-- Tertiary -->
+        <item name="colorTertiary">#1565C0</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#BBDEFB</item>
+        <item name="colorOnTertiaryContainer">#0D47A1</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">#FFFFFF</item>
+        <item name="colorErrorContainer">#FFCDD2</item>
+        <item name="colorOnErrorContainer">#B71C1C</item>
+
+        <!-- Background / Surface -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">#F1F8E9</item>
+        <item name="colorOnSurfaceVariant">#33691E</item>
+
+        <!-- Toolbar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Night theme -->
+    <style name="Theme.FamilyStock.Night" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#81C784</item>
+        <item name="colorOnPrimary">#1B5E20</item>
+        <item name="colorPrimaryContainer">#2E7D32</item>
+        <item name="colorOnPrimaryContainer">#C8E6C9</item>
+        <item name="colorSecondary">#FFB74D</item>
+        <item name="colorOnSecondary">#E65100</item>
+        <item name="colorSecondaryContainer">#BF360C</item>
+        <item name="colorOnSecondaryContainer">#FFCCBC</item>
+        <item name="colorSurfaceVariant">#1E2D1F</item>
+        <item name="colorOnSurfaceVariant">#A5D6A7</item>
+    </style>
+
+    <!-- Shape appearances -->
+    <style name="ShapeAppearance.Rounded8" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Rounded12" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>

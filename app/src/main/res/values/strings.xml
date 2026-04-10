@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FamilyStock</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_stats">Statistiques</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Common -->
+    <string name="cancel">Annuler</string>
+    <string name="save">Enregistrer</string>
+    <string name="delete">Supprimer</string>
+    <string name="confirm">Confirmer</string>
+    <string name="loading">Chargement…</string>
+    <string name="error_generic">Une erreur est survenue</string>
+
+    <!-- Stock -->
+    <string name="stock_empty">Aucun article dans le stock.\nScannez ou ajoutez un produit !</string>
+    <string name="add_article">Ajouter un article</string>
+    <string name="edit_article">Modifier l\'article</string>
+    <string name="delete_article_confirm">Supprimer cet article ?</string>
+    <string name="article_saved">Article enregistré ✓</string>
+    <string name="lot_added">Lot ajouté ✓</string>
+    <string name="consumption_recorded">Consommation enregistrée (FIFO)</string>
+
+    <!-- Scanner -->
+    <string name="scan_prompt">Scannez le code-barres du produit</string>
+    <string name="scan_manual_hint">Ex : 3017620422003</string>
+    <string name="product_found">Produit trouvé dans votre stock</string>
+    <string name="product_new">Nouveau produit — recherche en cours…</string>
+    <string name="product_unknown">Produit non trouvé sur Open Food Facts</string>
+    <string name="camera_permission_required">Permission caméra requise pour scanner</string>
+
+    <!-- Notifications -->
+    <string name="notif_expiry_title">Produits à consommer bientôt</string>
+    <string name="notif_stock_title">Stock insuffisant</string>
+    <string name="notif_channel_expiry">Expirations proches</string>
+    <string name="notif_channel_stock">Stock insuffisant</string>
+
+    <!-- Settings -->
+    <string name="settings_family_title">Configuration de la famille</string>
+    <string name="settings_adults_hint">Nombre d\'adultes</string>
+    <string name="settings_children_hint">Nombre d\'enfants</string>
+    <string name="settings_saved">Configuration sauvegardée ✓</string>
+
+    <!-- Autonomy -->
+    <string name="autonomy_weeks">%.1f semaine(s)</string>
+    <string name="autonomy_infinite">Illimitée</string>
+    <string name="autonomy_critical">Moins d\'1 semaine</string>
+
+    <!-- Reorder -->
+    <string name="reorder_title">Réapprovisionnement</string>
+    <string name="reorder_none">Aucun réapprovisionnement nécessaire !</string>
+    <string name="reorder_ordered">Commande enregistrée ✓</string>
+    <string name="reorder_received">Commande reçue ✓</string>
+</resources>

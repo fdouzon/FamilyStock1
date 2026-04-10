@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fragment_reorder.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/tvReorderCount"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textAppearance="?attr/textAppearanceTitleMedium" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRefreshSuggestions"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            app:icon="@android:drawable/ic_popup_sync" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOrderAll"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Commander tout" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvNoReorder"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="✅ Aucun réapprovisionnement nécessaire !"
+        android:gravity="center" android:padding="32dp"
+        android:visibility="gone"
+        android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSuggested"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="📋 Commandes en attente"
+        android:textAppearance="?attr/textAppearanceTitleSmall"
+        android:layout_marginTop="16dp" android:layout_marginBottom="8dp" />
+
+    <TextView android:id="@+id/tvPendingCount"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceBodySmall"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="8dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPending"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+</LinearLayout>

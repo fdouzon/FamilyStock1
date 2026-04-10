@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FamilyStock" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#81C784</item>
+        <item name="colorOnPrimary">#1B5E20</item>
+        <item name="colorPrimaryContainer">#2E7D32</item>
+        <item name="colorOnPrimaryContainer">#C8E6C9</item>
+        <item name="colorSecondary">#FFB74D</item>
+        <item name="colorOnSecondary">#E65100</item>
+        <item name="colorSecondaryContainer">#BF360C</item>
+        <item name="colorOnSecondaryContainer">#FFCCBC</item>
+        <item name="colorSurfaceVariant">#1E2D1F</item>
+        <item name="colorOnSurfaceVariant">#A5D6A7</item>
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

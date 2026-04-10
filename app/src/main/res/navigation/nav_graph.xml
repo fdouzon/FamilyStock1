@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- ── HOME ─────────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.familystock.ui.home.HomeFragment"
+        android:label="Accueil"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_articleDetail"
+            app:destination="@id/articleDetailFragment" />
+        <action
+            android:id="@+id/action_home_to_reorder"
+            app:destination="@id/reorderFragment" />
+    </fragment>
+
+    <!-- ── STOCK ─────────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/stockFragment"
+        android:name="com.familystock.ui.stock.StockFragment"
+        android:label="Stock"
+        tools:layout="@layout/fragment_stock">
+        <action
+            android:id="@+id/action_stock_to_articleDetail"
+            app:destination="@id/articleDetailFragment" />
+        <action
+            android:id="@+id/action_stock_to_addArticle"
+            app:destination="@id/addArticleFragment" />
+    </fragment>
+
+    <!-- ── ARTICLE DETAIL ────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/articleDetailFragment"
+        android:name="com.familystock.ui.stock.ArticleDetailFragment"
+        android:label="Détail article"
+        tools:layout="@layout/fragment_article_detail">
+        <argument
+            android:name="barcode"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_articleDetail_to_editArticle"
+            app:destination="@id/addArticleFragment" />
+        <action
+            android:id="@+id/action_articleDetail_to_stats"
+            app:destination="@id/statsFragment" />
+    </fragment>
+
+    <!-- ── ADD / EDIT ARTICLE ────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/addArticleFragment"
+        android:name="com.familystock.ui.stock.AddArticleFragment"
+        android:label="Nouvel article"
+        tools:layout="@layout/fragment_add_article">
+        <argument
+            android:name="barcode"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="name"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="brand"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="imageUrl"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <!-- ── REORDER ───────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/reorderFragment"
+        android:name="com.familystock.ui.stock.ReorderFragment"
+        android:label="Réapprovisionnement"
+        tools:layout="@layout/fragment_reorder" />
+
+    <!-- ── SCANNER ───────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.familystock.ui.scanner.ScannerFragment"
+        android:label="Scanner"
+        tools:layout="@layout/fragment_scanner">
+        <action
+            android:id="@+id/action_scanner_to_articleDetail"
+            app:destination="@id/articleDetailFragment" />
+        <action
+            android:id="@+id/action_scanner_to_addArticle"
+            app:destination="@id/addArticleFragment" />
+        <argument
+            android:name="autoScan"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+
+    <!-- ── STATS ─────────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.familystock.ui.stats.StatsFragment"
+        android:label="Statistiques"
+        tools:layout="@layout/fragment_stats">
+        <argument
+            android:name="barcode"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <!-- ── SETTINGS ──────────────────────────────────────────────────────── -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.familystock.ui.settings.SettingsFragment"
+        android:label="Paramètres"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

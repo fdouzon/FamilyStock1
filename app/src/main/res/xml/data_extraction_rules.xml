@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="familystock.db" />
+        <include domain="sharedpref" path="family_config.xml" />
+    </cloud-backup>
+</data-extraction-rules>
